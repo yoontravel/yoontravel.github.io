@@ -22,3 +22,10 @@ table.facts td:first-child{font-weight:700;width:34%;color:var(--navy)}
 .cards img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
 .cards div{padding:10px 12px;font-weight:600}
 footer{max-width:720px;margin:40px auto 20px;padding:0 20px;color:#777;font-size:13px}
+.cta{display:block;text-align:center;background:var(--coral);color:#fff!important;text-decoration:none;font-weight:700;font-size:18px;padding:15px 18px;border-radius:10px;margin:18px 0 6px}
+.cta-note{font-size:13px;color:#777;text-align:center;margin:0 0 18px}
+.pros{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pros div{background:var(--cream);border-radius:10px;padding:12px 14px}
+.pros h3{margin:0 0 6px;font-size:16px;color:var(--navy)}
+.pros ul{margin:0;padding-left:18px;font-size:15px}
+@media(max-width:560px){.pros{grid-template-columns:1fr}}
