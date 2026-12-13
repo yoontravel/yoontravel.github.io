@@ -33,3 +33,21 @@ footer{max-width:720px;margin:40px auto 20px;padding:0 20px;color:#777;font-size
 .searchbox h2{margin-top:0}
 .searchbox iframe{display:block;width:320px;max-width:100%;height:320px;border:0;border-radius:10px;margin:0 auto 10px;background:#fff}
 @media(max-width:390px){.searchbox{padding:18px 0 4px}.searchbox h2,.searchbox>p{padding:0 14px}}
+/* mobile readability (2026-12-13) */
+@media(max-width:600px){
+body{font-size:16px;line-height:1.6}
+header.site{padding:12px 16px}
+header.site span{display:block;margin:2px 0 0;font-size:12.5px}
+main{padding:14px 16px}
+h1{font-size:26px}
+h2{font-size:20px;margin-top:1.5em}
+figure{margin:14px 0}
+figure img{max-height:72vh;object-fit:cover}
+.cards{grid-template-columns:1fr 1fr;gap:10px}
+.cards div{padding:8px 10px;font-size:14px;line-height:1.35}
+table.facts,table.facts tbody,table.facts tr,table.facts td{display:block;width:100%}
+table.facts td:first-child{width:100%;padding-bottom:0;border-bottom:0;font-size:14px}
+table.facts td{padding:8px 14px}
+.cta{font-size:16px;padding:14px 12px}
+footer{padding:0 16px}
+}
