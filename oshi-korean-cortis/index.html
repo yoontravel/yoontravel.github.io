@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>推しの名前で学ぶ韓国語｜CORTIS編（非公式・無料）</title>
+<meta name="description" content="CORTISの推しを選ぶと、名前のハングル、ライブやお店で使えるひとこと、クイズ、韓国語のファンレターまで練習できます。登録なし・無料。">
+<meta property="og:title" content="推しの名前で学ぶ韓国語｜CORTIS編"><meta property="og:description" content="推しを選んで、名前から韓国語。登録なし・無料のファンメイドです。">
+<meta property="og:type" content="website"><meta property="og:url" content="https://yoontravel.github.io/oshi-korean-cortis/"><meta property="og:image" content="https://yoontravel.github.io/oshi-korean-cortis/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
+<style>
+:root{--bg:#eef1f5;--ink:#14171f;--sub:#596171;--line:#d3d9e2;--card:#fff;--c1:#1c42e8;--c2:#e04a12;--c3:#08794c}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 "Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;overflow-wrap:anywhere}
+[lang=ko]{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+main,header,footer{max-width:760px;margin:auto;padding:0 18px}header{padding-top:26px}
+.eyebrow{font-size:13px;color:var(--sub)}h1{font-size:clamp(27px,7.4vw,42px);line-height:1.3;letter-spacing:-.02em;margin:4px 0 8px;text-wrap:balance}
+h2{font-size:23px;line-height:1.4;margin-bottom:4px}section{padding:40px 0 0;scroll-margin-top:54px}.lead{color:var(--sub);font-size:15px;margin-bottom:16px}
+button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}:focus-visible{outline:3px solid var(--c1);outline-offset:2px}
+.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+.pick button{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:9px 4px;min-height:58px;line-height:1.35;font-weight:700}
+.pick small{display:block;font-weight:400;font-size:12px;color:var(--sub)}.pick [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.pick [aria-pressed=true] small{color:#c9d0dc}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:20px}
+nav div{max-width:760px;margin:auto;padding:0 10px;display:flex}nav a{flex:1;text-align:center;padding:11px 2px;font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+#name{display:flex;gap:8px}.syl{flex:1;min-width:0;background:var(--card);border:0;border-radius:14px;padding:14px 4px 12px;text-align:center}
+.syl b{display:block;font:400 clamp(54px,19vw,116px)/1.12 "Black Han Sans","Malgun Gothic",sans-serif}
+.jm{display:flex;justify-content:center;gap:3px}.j{border-radius:7px;color:#fff;font-weight:700;font-size:18px;line-height:1.25;padding:4px 5px 5px;min-width:30px}.j i{display:block;font:400 11px/1.2 sans-serif;white-space:nowrap}
+.k1{background:var(--c1)}.k2{background:var(--c2)}.k3{background:var(--c3)}
+.key{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--sub);margin:12px 0 22px}.key span:before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;background:var(--k);margin-right:5px}
+.row{display:flex;gap:12px;align-items:center;background:var(--card);border-radius:12px;padding:13px 14px;margin-top:8px}.row>div{flex:1;min-width:0}
+.ko,.q,#letter{word-break:keep-all}.ko{font-size:19px;font-weight:700;line-height:1.45}.ko mark{background:none;color:var(--c1)}.yomi{font-size:13px;color:var(--sub)}
+.say{flex:none;width:46px;height:46px;border-radius:50%;border:0;background:var(--ink);display:grid;place-items:center}.say svg{width:20px;fill:#fff}
+.done{flex:none;border:2px solid var(--line);background:none;border-radius:9px;font-size:12px;min-height:44px;padding:0 9px;color:var(--sub);white-space:nowrap}.done[aria-pressed=true]{background:var(--c3);border-color:var(--c3);color:#fff}
+.tabs{display:flex;gap:8px;margin:0 0 12px;flex-wrap:wrap}.tabs button,.opt button{background:var(--card);border:2px solid var(--line);border-radius:9px;padding:8px 14px;min-height:44px;font-size:15px}.tabs [aria-pressed=true],.opt [aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.box{background:var(--card);border-radius:14px;padding:20px 18px}.q{font-size:25px;font-weight:700;line-height:1.45;margin:4px 0 14px}.ans{display:grid;gap:8px}.ans button{text-align:left;background:var(--bg);border:2px solid transparent;border-radius:10px;padding:11px 14px;min-height:48px}
+.ans .ok{border-color:var(--c3);background:#e2f3ea}.ans .ng{border-color:var(--c2);background:#fdeae2}
+.main{background:var(--c1);color:#fff;border:0;border-radius:10px;font-weight:700;padding:12px 20px;min-height:48px;text-decoration:none;display:inline-block;margin:14px 8px 0 0}.sec{background:none;color:var(--ink);border:2px solid var(--ink)}
+.opt{margin-bottom:16px}.opt p{font-weight:700;font-size:14px;margin-bottom:6px}.opt div{display:grid;gap:6px}.opt button{text-align:left}
+input{width:100%;border:2px solid var(--line);border-radius:9px;padding:10px 12px;background:#fff;font-size:16px}
+#letter{white-space:pre-line;font-size:18px;line-height:1.9;border-top:2px dashed var(--line);margin-top:18px;padding-top:16px}#letterJa{white-space:pre-line;color:var(--sub);font-size:14px;margin-top:12px}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:9px;padding:10px 16px;font-size:14px;width:max-content;max-width:90vw;visibility:hidden}#toast.on{visibility:visible}
+footer{padding-top:44px;padding-bottom:70px;font-size:13px;color:var(--sub)}footer a{color:var(--ink)}
+@media(min-width:620px){.pick{grid-template-columns:repeat(6,1fr)}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><p class="eyebrow">CORTIS編　ファンが作った非公式ページ・無料・登録なし</p><h1>推しの名前から、<br>韓国語をはじめよう</h1><p>推しを選ぶと、下の内容がぜんぶ推しの名前に変わります。</p><div class="pick" id="pick" role="group" aria-label="推しを選ぶ"></div></header>
+<nav aria-label="メニュー"><div><a href="#s1">名前</a><a href="#s2">ひとこと</a><a href="#s3">クイズ</a><a href="#s4">手紙</a></div></nav>
+<main>
+<section id="s1"><h2>名前をハングルで読む</h2><p class="lead">文字を押すと音が出ます。ハングルは、部品の組み合わせです。</p><div id="name"></div>
+<div class="key"><span style="--k:var(--c1)">はじめの子音</span><span style="--k:var(--c2)">母音</span><span style="--k:var(--c3)">下につく音（パッチム）</span></div><p class="lead" style="margin-top:-12px">ㅓは口を大きめに開けた「オ」、ㅡは口を横に引いた「ウ」です。</p>
+<h3>もう読める、韓国旅行のことば</h3><p class="lead" style="margin-bottom:4px">青い文字は、推しの名前と同じ文字です。</p><div id="words"></div></section>
+<section id="s2"><h2>そのまま使えるひとこと</h2><p class="lead">覚えたら「覚えた」を押してください。<span id="cnt"></span></p><div class="tabs" id="tabs" role="group" aria-label="場面を選ぶ"></div><div id="list"></div></section>
+<section id="s3"><h2>5問クイズ</h2><p class="lead">韓国語を見て、意味を選んでください。</p><div class="box" id="quiz" aria-live="polite"></div></section>
+<section id="s4"><h2>韓国語で手紙を書く</h2><p class="lead">選ぶだけで短いファンレターができます。書き写す練習にも使えます。</p><div class="box"><div class="opt"><p><label for="me">あなたの名前（書かなくてもOK）</label></p><input id="me" maxlength="20" autocomplete="off" placeholder="例：유이（ユイ）"></div><div id="opts"></div><div id="letter" lang="ko"></div><div id="letterJa"></div><button class="main" id="copy">韓国語をコピー</button><button class="main sec" id="read">音で聞く</button></div></section>
+<section><h2>使ってみた感想を教えてください</h2><p class="lead" style="margin-bottom:0">「この言葉も入れてほしい」「次はこのグループがいい」など、Xの返信で待っています。</p><a class="main" id="fb" href="https://x.com/yoontravel_kr" target="_blank" rel="noopener">Xで感想を送る</a><button class="main sec" id="share">友だちに教える</button></section>
+</main>
+<footer><p>作った人：<a href="https://x.com/yoontravel_kr" target="_blank" rel="noopener">ユン（@yoontravel_kr）</a>　韓国に住む韓国人です。</p><p>このページはファンが作った非公式の学習ページで、CORTIS、BIGHIT MUSIC、HYBEとは関係ありません。写真・ロゴ・歌詞は使っていません。入力した名前や記録は、お使いの端末の中だけで使い、どこにも送りません。カタカナの読みは目安です。音声は端末の読み上げ機能で、本人の声ではありません。</p></footer><div id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s),el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e},esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const M={martin:['마틴','マーティン','マティン',[['마트','マトゥ','スーパー'],['마스크','マスク','マスク'],['마지막','マジマク','最後']]],
+james:['제임스','ジェームス','ジェイムス',[['제주도','チェジュド','済州島'],['버스','ボス','バス'],['주스','ジュス','ジュース']]],
+juhoon:['주훈','ジュフン','ジュフン',[['주세요','ジュセヨ','ください'],['주스','ジュス','ジュース'],['제주도','チェジュド','済州島']]],
+seonghyeon:['성현','ソンヒョン','ソンヒョン',[['성수','ソンス','聖水（カフェが多い街）'],['현금','ヒョングム','現金'],['남성','ナムソン','男性（トイレの表示など）']]],
+keonho:['건호','ゴンホ','ゴノ',[['호텔','ホテル','ホテル'],['건대','コンデ','建大（学生の街）'],['번호','ボノ','番号']]],
+all:['코르티스','全員','コルティス',[['코엑스','コエクス','COEX（江南の大型施設）'],['티켓','ティケッ','チケット'],['버스','ボス','バス']]]};
+const P=[['応援',[['{N}, 항상 응원해요!','{K}、ハンサン ウンウォネヨ','{J}、いつも応援しています！'],['오늘 무대 최고였어요!','オヌル ムデ チェゴヨッソヨ','今日のステージ、最高でした！'],['{N} 덕분에 힘이 나요','{K} トクプネ ヒミ ナヨ','{J}のおかげで元気が出ます'],['아프지 말고 건강하세요','アプジ マルゴ コンガンハセヨ','体に気をつけて、元気でいてください'],['일본에 또 와 주세요!','イルボネ ト ワ ジュセヨ','また日本に来てください！']]],
+['ライブ会場',[['저는 {N} 팬이에요','チョヌン {K} ペニエヨ','私は{J}のファンです'],['여기 줄 맞아요?','ヨギ チュル マジャヨ','この列で合っていますか？'],['굿즈는 어디서 사요?','クッズヌン オディソ サヨ','グッズはどこで買えますか？'],['사진 찍어도 돼요?','サジン チゴド テヨ','写真を撮ってもいいですか？'],['누구 좋아해요?','ヌグ チョアヘヨ','誰が好きですか？']]],
+['お店',[['{N} 포토카드 있어요?','{K} ポトカドゥ イッソヨ','{J}のトレカはありますか？'],['이거 하나 주세요','イゴ ハナ ジュセヨ','これを1つください'],['봉투 주세요','ポントゥ ジュセヨ','袋をください'],['카드 돼요?','カドゥ テヨ','カードは使えますか？'],['택스 리펀 돼요?','テクス リポン テヨ','免税の手続きはできますか？']]]];
+const O=[['好きになったきっかけ',[['노래를 듣고 팬이 됐어요.','歌を聴いてファンになりました。'],['무대를 보고 팬이 됐어요.','ステージを見てファンになりました。'],['친구가 알려 줘서 팬이 됐어요.','友だちに教えてもらってファンになりました。']]],
+['伝えたいこと',[['힘들 때 노래를 들으면 힘이 나요.','つらいとき、歌を聴くと元気が出ます。'],['언젠가 콘서트에 꼭 가고 싶어요.','いつかコンサートに必ず行きたいです。'],['{N} 덕분에 한국어 공부를 시작했어요.','{J}のおかげで韓国語の勉強を始めました。']]],
+['むすび',[['아프지 말고 항상 건강하세요.','体に気をつけて、いつも元気でいてください。'],['앞으로도 계속 응원할게요.','これからもずっと応援します。'],['일본에서 또 만나요!','また日本で会いましょう！']]]];
+const C='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ',V='ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ',F=' ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ',S={ㅁ:'m',ㅌ:'t',ㅈ:'j',ㅇ:'なし',ㅅ:'s',ㅎ:'h',ㄱ:'k/g',ㅋ:'k',ㄹ:'r',ㅏ:'ア',ㅣ:'イ',ㅔ:'エ',ㅡ:'ウ',ㅜ:'ウ',ㅓ:'オ',ㅕ:'ヨ',ㅗ:'オ'},SF={ㄴ:'n',ㅁ:'m',ㅇ:'ng'};
+let st={m:'martin',done:[]};try{st={...st,...JSON.parse(localStorage.getItem('oshiko')||'{}')}}catch(e){}if(!M[st.m])st.m='martin';if(!Array.isArray(st.done))st.done=[];
+const save=()=>{try{localStorage.setItem('oshiko',JSON.stringify(st))}catch(e){}};
+let tab=0,sel=[0,0,0],T;const jp=()=>st.m=='all'?'CORTIS':M[st.m][1];
+const fill=(s,mark)=>s.replace('{N}',mark?`<mark>${M[st.m][0]}</mark>`:M[st.m][0]).replace('{K}',M[st.m][2]).replace('{J}',jp());
+const toast=s=>{const t=$('#toast');t.textContent=s;t.className='on';clearTimeout(T);T=setTimeout(()=>t.className='',2600)};
+let voice;const lv=()=>{voice=window.speechSynthesis?speechSynthesis.getVoices().find(v=>/^ko/i.test(v.lang)):null};if(window.speechSynthesis){lv();speechSynthesis.onvoiceschanged=lv}
+function say(t){if(!window.speechSynthesis)return toast('このブラウザでは音声が使えません');lv();if(speechSynthesis.getVoices().length&&!voice)return toast('この端末に韓国語の音声が入っていません');speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ko-KR';u.rate=.8;if(voice)u.voice=voice;speechSynthesis.speak(u)}
+const sayBtn=t=>{const b=el('button','say','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 5V4L8 9zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.500 4.500 0 0 0 2.500-4z"/></svg>');b.setAttribute('aria-label',t+' を聞く');b.onclick=()=>say(t);return b};
+function name(){const n=M[st.m][0],w=$('#name');w.replaceChildren(...[...n].map(ch=>{const c=ch.charCodeAt(0)-44032,a=C[c/588|0],v=V[(c%588)/28|0],f=F[c%28];const b=el('button','syl',`<b lang="ko">${ch}</b><span class="jm"><span class="j k1" lang="ko">${a}<i>${S[a]||''}</i></span><span class="j k2" lang="ko">${v}<i>${S[v]||''}</i></span>${f!=' '?`<span class="j k3" lang="ko">${f}<i>${SF[f]||''}</i></span>`:''}</span>`);b.setAttribute('aria-label',ch+' を聞く');b.onclick=()=>say(ch);return b}));
+$('#words').replaceChildren(...M[st.m][3].map(([k,y,j])=>{const r=el('div','row'),d=el('div',0,`<p class="ko" lang="ko">${[...k].map(c=>n.includes(c)?`<mark>${c}</mark>`:c).join('')}</p><p class="yomi">${y}</p><p>${j}</p>`);r.append(d,sayBtn(k));return r}))}
+function list(){$('#tabs').replaceChildren(...P.map((p,i)=>{const b=el('button',0,p[0]);b.setAttribute('aria-pressed',i==tab);b.onclick=()=>{tab=i;list()};return b}));
+$('#list').replaceChildren(...P[tab][1].map((p,i)=>{const id=tab+'-'+i,r=el('div','row'),d=el('div',0,`<p class="ko" lang="ko">${fill(p[0],1)}</p><p class="yomi">${fill(p[1])}</p><p>${fill(p[2])}</p>`),b=el('button','done','覚えた');b.setAttribute('aria-pressed',st.done.includes(id));b.onclick=()=>{st.done=st.done.includes(id)?st.done.filter(x=>x!=id):[...st.done,id];b.setAttribute('aria-pressed',st.done.includes(id));save();cnt()};r.append(d,b,sayBtn(fill(p[0])));return r}));cnt()}
+const cnt=()=>$('#cnt').textContent=`いま ${st.done.length} / 15`;
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let Q,qi,ok;function start(){Q=shuf(P.flatMap(p=>p[1])).slice(0,5);qi=ok=0;ask()}
+function ask(){const q=Q[qi],b=$('#quiz'),o=shuf([q,...shuf(P.flatMap(p=>p[1]).filter(x=>x!=q)).slice(0,3)]),a=el('div','ans');b.replaceChildren(el('p','yomi',`${qi+1} / 5`),el('p','q',`<span lang="ko">${fill(q[0],1)}</span>`),a);
+o.forEach(x=>{const e=el('button',0,fill(x[2]));e.onclick=()=>{[...a.children].forEach((c,i)=>{c.disabled=true;if(o[i]==q)c.className='ok'});if(x==q)ok++;else e.className='ng';const n=el('button','main',qi<4?'次へ':'結果を見る');n.onclick=()=>{qi++;qi<5?ask():end()};b.append(el('p','yomi','読み：'+fill(q[1])),n);n.focus({preventScroll:true})};a.append(e)})}
+function end(){const b=$('#quiz'),r=el('button','main','もう一度'),x=el('a','main sec','結果をXに投稿');r.onclick=start;x.target='_blank';x.rel='noopener';x.href=xurl(`推しの名前で学ぶ韓国語クイズ、5問中${ok}問正解でした！`);b.replaceChildren(el('p','q',`5問中 ${ok}問 正解！`),el('p',0,ok==5?'全問正解です。もう現地で使えますね。':ok>2?'いい調子です。まちがえた言葉は「ひとこと」で聞き直せます。':'大丈夫。「ひとこと」で音を聞いてから、もう一度どうぞ。'),r,x)}
+const URL_='https://yoontravel.github.io/oshi-korean-cortis/',xurl=t=>'https://x.com/intent/post?text='+encodeURIComponent(t+'\n')+'&url='+encodeURIComponent(URL_);
+function letter(){$('#opts').replaceChildren(...O.map((o,i)=>{const w=el('div','opt',`<p>${o[0]}</p>`),g=el('div');o[1].forEach((x,k)=>{const b=el('button',0,fill(x[1]));b.setAttribute('aria-pressed',sel[i]==k);b.onclick=()=>{sel[i]=k;letter()};g.append(b)});w.append(g);return w}));text()}
+function text(){const me=$('#me').value.trim(),L=O.map((o,i)=>o[1][sel[i]]),all=st.m=='all';$('#letter').textContent=[`안녕하세요, ${M[st.m][0]}${all?' 여러분':''}!`,'저는 일본에 사는 팬이에요.'+(me?` 이름은 ${me}입니다.`:''),...L.map(l=>fill(l[0])),...(me?[`${me} 드림`]:[])].join('\n');$('#letterJa').textContent=[`こんにちは、${jp()}${all?'のみなさん':''}！`,'私は日本に住んでいるファンです。'+(me?`名前は${me}です。`:''),...L.map(l=>fill(l[1])),...(me?[`${me}より`]:[])].join('\n')}
+function pick(){$('#pick').replaceChildren(...Object.entries(M).map(([k,m])=>{const b=el('button',0,`<span lang="ko">${m[0]}</span><small>${m[1]}</small>`);b.setAttribute('aria-pressed',k==st.m);b.onclick=()=>{st.m=k;save();render();$('#pick').children[Object.keys(M).indexOf(k)].focus({preventScroll:true})};return b}))}
+function render(){pick();name();list();letter();start()}
+$('#me').oninput=text;$('#read').onclick=()=>say($('#letter').textContent);
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText($('#letter').textContent);toast('コピーしました')}catch(e){const r=document.createRange();r.selectNodeContents($('#letter'));getSelection().removeAllRanges();getSelection().addRange(r);toast('文章を選びました。長押しでコピーしてください')}};
+$('#share').onclick=async()=>{const d={title:document.title,text:'推しの名前で学ぶ韓国語（CORTIS編）',url:URL_};if(navigator.share){try{await navigator.share(d)}catch(e){}}else window.open(xurl(d.text),'_blank','noopener')};
+render();
+</script></body></html>
